@@ -12,3 +12,4 @@ C:\Users\poker\Documents\VSCode\Proyectos\Foundational-C-with-Microsoft-Certific
 C:\Users\poker\Documents\VSCode\Proyectos\Foundational-C-with-Microsoft-Certification\Write_Your_First_C#_Code\obj\Debug\net9.0\Write_Your_First_C#_Code.pdb
 C:\Users\poker\Documents\VSCode\Proyectos\Foundational-C-with-Microsoft-Certification\Write_Your_First_C#_Code\obj\Debug\net9.0\Write_Your_First_C#_Code.genruntimeconfig.cache
 C:\Users\poker\Documents\VSCode\Proyectos\Foundational-C-with-Microsoft-Certification\Write_Your_First_C#_Code\obj\Debug\net9.0\ref\Write_Your_First_C#_Code.dll
+C:\Users\poker\Documents\VSCode\Proyectos\Foundational-C-with-Microsoft-Certification\Write_Your_First_C#_Code\obj\Debug\net9.0\Write_Your_First_C#_Code.sourcelink.json

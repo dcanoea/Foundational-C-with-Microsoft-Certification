@@ -1,0 +1,15 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": ".NET Core Launch (console)",
+            "type": "coreclr",
+            "request": "launch",
+            "program": "${workspaceFolder}/Write_Your_First_C#_Code/bin/Debug/net9.0/Write_Your_First_C#_Code.dll",
+            "args": [],
+            "cwd": "${workspaceFolder}/Write_Your_First_C#_Code",
+            "stopAtEntry": false,
+            "console": "internalConsole"
+        }
+    ]
+}

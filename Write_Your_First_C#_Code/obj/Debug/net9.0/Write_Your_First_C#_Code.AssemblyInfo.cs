@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Write_Your_First_C#_Code")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3d5f7d98d026cfb60c3c4a5056f1c3b34e21092b")]
 [assembly: System.Reflection.AssemblyProductAttribute("Write_Your_First_C#_Code")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Write_Your_First_C#_Code")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
