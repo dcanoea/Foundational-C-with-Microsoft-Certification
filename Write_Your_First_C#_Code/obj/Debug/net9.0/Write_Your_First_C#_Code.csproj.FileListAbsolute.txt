@@ -1,0 +1,14 @@
+C:\Users\poker\Documents\VSCode\Proyectos\Foundational-C-with-Microsoft-Certification\Write_Your_First_C#_Code\bin\Debug\net9.0\Write_Your_First_C#_Code.exe
+C:\Users\poker\Documents\VSCode\Proyectos\Foundational-C-with-Microsoft-Certification\Write_Your_First_C#_Code\bin\Debug\net9.0\Write_Your_First_C#_Code.deps.json
+C:\Users\poker\Documents\VSCode\Proyectos\Foundational-C-with-Microsoft-Certification\Write_Your_First_C#_Code\bin\Debug\net9.0\Write_Your_First_C#_Code.runtimeconfig.json
+C:\Users\poker\Documents\VSCode\Proyectos\Foundational-C-with-Microsoft-Certification\Write_Your_First_C#_Code\bin\Debug\net9.0\Write_Your_First_C#_Code.dll
+C:\Users\poker\Documents\VSCode\Proyectos\Foundational-C-with-Microsoft-Certification\Write_Your_First_C#_Code\bin\Debug\net9.0\Write_Your_First_C#_Code.pdb
+C:\Users\poker\Documents\VSCode\Proyectos\Foundational-C-with-Microsoft-Certification\Write_Your_First_C#_Code\obj\Debug\net9.0\Write_Your_First_C#_Code.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\poker\Documents\VSCode\Proyectos\Foundational-C-with-Microsoft-Certification\Write_Your_First_C#_Code\obj\Debug\net9.0\Write_Your_First_C#_Code.AssemblyInfoInputs.cache
+C:\Users\poker\Documents\VSCode\Proyectos\Foundational-C-with-Microsoft-Certification\Write_Your_First_C#_Code\obj\Debug\net9.0\Write_Your_First_C#_Code.AssemblyInfo.cs
+C:\Users\poker\Documents\VSCode\Proyectos\Foundational-C-with-Microsoft-Certification\Write_Your_First_C#_Code\obj\Debug\net9.0\Write_Your_First_C#_Code.csproj.CoreCompileInputs.cache
+C:\Users\poker\Documents\VSCode\Proyectos\Foundational-C-with-Microsoft-Certification\Write_Your_First_C#_Code\obj\Debug\net9.0\Write_Your_First_C#_Code.dll
+C:\Users\poker\Documents\VSCode\Proyectos\Foundational-C-with-Microsoft-Certification\Write_Your_First_C#_Code\obj\Debug\net9.0\refint\Write_Your_First_C#_Code.dll
+C:\Users\poker\Documents\VSCode\Proyectos\Foundational-C-with-Microsoft-Certification\Write_Your_First_C#_Code\obj\Debug\net9.0\Write_Your_First_C#_Code.pdb
+C:\Users\poker\Documents\VSCode\Proyectos\Foundational-C-with-Microsoft-Certification\Write_Your_First_C#_Code\obj\Debug\net9.0\Write_Your_First_C#_Code.genruntimeconfig.cache
+C:\Users\poker\Documents\VSCode\Proyectos\Foundational-C-with-Microsoft-Certification\Write_Your_First_C#_Code\obj\Debug\net9.0\ref\Write_Your_First_C#_Code.dll
